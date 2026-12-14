@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="900" viewBox="0 0 1120 900" font-family="Segoe UI, Arial, sans-serif">
 <rect x="0" y="0" width="1120" height="900" fill="#faf8f3"/>
 <text x="60" y="34" font-size="20" font-weight="700" fill="#2e3a2a">Lev Plus — типовий план містечка на 1 га</text>
-<text x="60" y="52" font-size="12.5" fill="#6b7461">Чорновик 14.12.2026 · ділянка 100 × 100 м · 10 ділянок по 6 соток · типи будиночків — приклад, тип обирає покупець</text>
+<text x="60" y="52" font-size="12.5" fill="#6b7461">Чорновик 15.12.2026 · ділянка 100 × 100 м · 10 ділянок по 6 соток · типи будиночків — приклад, тип обирає покупець</text>
 <rect x="32" y="781" width="756" height="42" fill="#c9c9c4"/>
 <text x="550" y="806.2" font-size="11" fill="#6b7461" text-anchor="middle">дорога загального користування</text>
 <rect x="60" y="60" width="700" height="700" fill="#e6efd8" stroke="#5d8045" stroke-width="2"/>
@@ -58,10 +58,8 @@
 <text x="410" y="695.6" font-size="10.5" fill="#2e3a2a" text-anchor="middle">парковка · 12 місць</text>
 <rect x="102" y="641" width="175" height="105" fill="#efe6d2" stroke="#d2c4a4" stroke-width="0.8"/>
 <rect x="130" y="665.5" width="49" height="49" fill="#a8744a"/>
-<rect x="200" y="679.5" width="42" height="28" fill="#c39a72"/>
 <text x="154.5" y="655" font-size="9.5" fill="#2e3a2a" text-anchor="middle">будинок персоналу</text>
-<text x="154.5" y="732" font-size="9.5" fill="#2e3a2a" text-anchor="middle">і рецепція</text>
-<text x="221" y="669" font-size="9" fill="#2e3a2a" text-anchor="middle">пральня, склад</text>
+<text x="154.5" y="732" font-size="9.5" fill="#2e3a2a" text-anchor="middle">рецепція, склад білизни</text>
 <rect x="550" y="641" width="161" height="105" fill="#e6e5e0" stroke="#7fa65e" stroke-width="4"/>
 <circle cx="581.5" cy="669" r="9.1" fill="#7fb3d5" stroke="#4d86ad"/>
 <text x="581.5" y="692.8" font-size="8.5" fill="#2e3a2a" text-anchor="middle">свердловина</text>
@@ -179,6 +177,8 @@
 <circle cx="326" cy="739" r="11.9" fill="#7fa65e" fill-opacity="0.85"/>
 <circle cx="494" cy="739" r="11.9" fill="#5f8a45" fill-opacity="0.85"/>
 <circle cx="735.5" cy="655" r="14.7" fill="#7fa65e" fill-opacity="0.85"/>
+<line x1="64.2" y1="753.7" x2="382" y2="753.7" stroke="#7fa65e" stroke-width="7" stroke-linecap="round"/>
+<line x1="438" y1="753.7" x2="755.8" y2="753.7" stroke="#7fa65e" stroke-width="7" stroke-linecap="round"/>
 <polyline points="620,641 620,625.6 415.6,625.6 415.6,67" fill="none" stroke="#5a6b7a" stroke-width="1.6" stroke-dasharray="6 4"/>
 <polyline points="179,690 277,690 277,625.6 403,625.6" fill="none" stroke="#5a6b7a" stroke-width="1.6" stroke-dasharray="6 4"/>
 <circle cx="429.6" cy="592" r="6.3" fill="#f2c230" stroke="#a7811a" stroke-width="1"/>
@@ -224,42 +224,44 @@
 <text x="828" y="144" font-size="12" fill="#2e3a2a">дві спальні — 64 м²</text>
 <rect x="800" y="156" width="20" height="13" fill="#dcc093" stroke="#b89a68"/>
 <text x="828" y="166" font-size="12" fill="#2e3a2a">тераса; блакитне коло — чан</text>
-<rect x="800" y="178" width="20" height="13" fill="#f2f7ea" stroke="#94b07a" stroke-dasharray="4 3"/>
-<text x="828" y="188" font-size="12" fill="#2e3a2a">межа ділянки (без парканів)</text>
-<rect x="800" y="200" width="20" height="13" fill="#e3d7bf" stroke="#c4b394"/>
-<text x="828" y="210" font-size="12" fill="#2e3a2a">алея, доріжки, в’їзд</text>
-<rect x="800" y="222" width="20" height="13" fill="#d9d3c4"/>
-<text x="828" y="232" font-size="12" fill="#2e3a2a">парковка</text>
-<circle cx="810" cy="251" r="7" fill="#7fa65e"/>
-<text x="828" y="254" font-size="12" fill="#2e3a2a">дерева</text>
-<circle cx="810" cy="273" r="5" fill="#f2c230" stroke="#a7811a"/>
-<text x="828" y="276" font-size="12" fill="#2e3a2a">ліхтарі; малі — біля доріжок</text>
-<line x1="800" y1="295" x2="820" y2="295" stroke="#5a6b7a" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="828" y="298" font-size="12" fill="#2e3a2a">головна траса мереж</text>
-<text x="800" y="324" font-size="14" font-weight="700" fill="#2e3a2a">Що виходить на плані</text>
-<text x="800" y="344" font-size="11.5" fill="#2e3a2a" font-weight="700">Ділянки під будиночки</text>
-<text x="1100" y="344" font-size="11.5" fill="#2e3a2a" text-anchor="end">10 × 600 м² = 60 сот.</text>
-<text x="800" y="362" font-size="11.5" fill="#2e3a2a" font-weight="700">Спільна територія</text>
-<text x="1100" y="362" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 40 сот.</text>
-<text x="800" y="380" font-size="11.5" fill="#6b7461" >алея 4 × 82 м</text>
-<text x="1100" y="380" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 328 м²</text>
-<text x="800" y="398" font-size="11.5" fill="#6b7461" >парковка й в’їзд</text>
-<text x="1100" y="398" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 390 м²</text>
-<text x="800" y="416" font-size="11.5" fill="#6b7461" >доріжки до будиночків</text>
-<text x="1100" y="416" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 248 м × 1,5 м</text>
-<text x="800" y="434" font-size="11.5" fill="#6b7461" >будинок персоналу, двір</text>
-<text x="1100" y="434" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 375 м²</text>
-<text x="800" y="452" font-size="11.5" fill="#6b7461" >технічний двір</text>
-<text x="1100" y="452" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 345 м²</text>
-<text x="800" y="470" font-size="11.5" fill="#6b7461" >зелень, вогнище, майданчик</text>
-<text x="1100" y="470" font-size="11.5" fill="#2e3a2a" text-anchor="end">решта</text>
-<text x="800" y="488" font-size="11.5" fill="#2e3a2a" font-weight="700">Траса мереж</text>
-<text x="1100" y="488" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 394 м</text>
-<text x="800" y="506" font-size="11.5" fill="#2e3a2a" font-weight="700">Ліхтарі</text>
-<text x="1100" y="506" font-size="11.5" fill="#2e3a2a" text-anchor="end">12 опор + 20 біля доріжок</text>
-<text x="800" y="536" font-size="11.5" fill="#6b7461">Приклад складу: 6 Comfort, 2 з однією спальнею,</text>
-<text x="800" y="552" font-size="11.5" fill="#6b7461">2 з двома. Тераси дивляться назовні, на зелень;</text>
-<text x="800" y="568" font-size="11.5" fill="#6b7461">будиночки через один зсунуті вглиб, щоб сусіди</text>
-<text x="800" y="584" font-size="11.5" fill="#6b7461">не дивилися одне на одного. Машини лишаються</text>
-<text x="800" y="600" font-size="11.5" fill="#6b7461">на парковці, далі — пішки.</text>
+<line x1="800" y1="185" x2="820" y2="185" stroke="#7fa65e" stroke-width="7" stroke-linecap="round"/>
+<text x="828" y="188" font-size="12" fill="#2e3a2a">живопліт замість паркану</text>
+<rect x="800" y="200" width="20" height="13" fill="#f2f7ea" stroke="#94b07a" stroke-dasharray="4 3"/>
+<text x="828" y="210" font-size="12" fill="#2e3a2a">межа ділянки (без парканів)</text>
+<rect x="800" y="222" width="20" height="13" fill="#e3d7bf" stroke="#c4b394"/>
+<text x="828" y="232" font-size="12" fill="#2e3a2a">алея, доріжки, в’їзд</text>
+<rect x="800" y="244" width="20" height="13" fill="#d9d3c4"/>
+<text x="828" y="254" font-size="12" fill="#2e3a2a">парковка</text>
+<circle cx="810" cy="273" r="7" fill="#7fa65e"/>
+<text x="828" y="276" font-size="12" fill="#2e3a2a">дерева</text>
+<circle cx="810" cy="295" r="5" fill="#f2c230" stroke="#a7811a"/>
+<text x="828" y="298" font-size="12" fill="#2e3a2a">ліхтарі; малі — біля доріжок</text>
+<line x1="800" y1="317" x2="820" y2="317" stroke="#5a6b7a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="828" y="320" font-size="12" fill="#2e3a2a">головна траса мереж</text>
+<text x="800" y="346" font-size="14" font-weight="700" fill="#2e3a2a">Що виходить на плані</text>
+<text x="800" y="366" font-size="11.5" fill="#2e3a2a" font-weight="700">Ділянки під будиночки</text>
+<text x="1100" y="366" font-size="11.5" fill="#2e3a2a" text-anchor="end">10 × 600 м² = 60 сот.</text>
+<text x="800" y="384" font-size="11.5" fill="#2e3a2a" font-weight="700">Спільна територія</text>
+<text x="1100" y="384" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 40 сот.</text>
+<text x="800" y="402" font-size="11.5" fill="#6b7461" >алея 4 × 82 м</text>
+<text x="1100" y="402" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 328 м²</text>
+<text x="800" y="420" font-size="11.5" fill="#6b7461" >парковка й в’їзд</text>
+<text x="1100" y="420" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 390 м²</text>
+<text x="800" y="438" font-size="11.5" fill="#6b7461" >доріжки до будиночків</text>
+<text x="1100" y="438" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 248 м × 1,5 м</text>
+<text x="800" y="456" font-size="11.5" fill="#6b7461" >будинок персоналу, двір</text>
+<text x="1100" y="456" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 375 м²</text>
+<text x="800" y="474" font-size="11.5" fill="#6b7461" >технічний двір</text>
+<text x="1100" y="474" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 345 м²</text>
+<text x="800" y="492" font-size="11.5" fill="#6b7461" >зелень, вогнище, майданчик</text>
+<text x="1100" y="492" font-size="11.5" fill="#2e3a2a" text-anchor="end">решта</text>
+<text x="800" y="510" font-size="11.5" fill="#2e3a2a" font-weight="700">Траса мереж</text>
+<text x="1100" y="510" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 394 м</text>
+<text x="800" y="528" font-size="11.5" fill="#2e3a2a" font-weight="700">Ліхтарі</text>
+<text x="1100" y="528" font-size="11.5" fill="#2e3a2a" text-anchor="end">12 опор + 20 біля доріжок</text>
+<text x="800" y="558" font-size="11.5" fill="#6b7461">Приклад складу: 6 Comfort, 2 з однією спальнею,</text>
+<text x="800" y="574" font-size="11.5" fill="#6b7461">2 з двома. Тераси дивляться назовні, на зелень;</text>
+<text x="800" y="590" font-size="11.5" fill="#6b7461">будиночки через один зсунуті вглиб, щоб сусіди</text>
+<text x="800" y="606" font-size="11.5" fill="#6b7461">не дивилися одне на одного. Машини лишаються</text>
+<text x="800" y="622" font-size="11.5" fill="#6b7461">на парковці, далі — пішки.</text>
 </svg>
