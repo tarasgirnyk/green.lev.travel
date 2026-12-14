@@ -1,5 +1,7 @@
 # Green.Lev.Travel — наступні кроки
 
+> **Застарілий документ (жовтень 2026).** Модель змінилася: діє [Конституція Lev Plus](constitution.md), поточний план — [project/00-plan.md](project/00-plan.md). Файл збережено як історію.
+
 ## План
 
 Детальний розподіл задач по людях — [first-project-plan.md](first-project-plan.md).
