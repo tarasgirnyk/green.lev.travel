@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="900" viewBox="0 0 1120 900" font-family="Segoe UI, Arial, sans-serif">
 <rect x="0" y="0" width="1120" height="900" fill="#faf8f3"/>
 <text x="60" y="34" font-size="20" font-weight="700" fill="#2e3a2a">Lev Plus — містечко на 1 га: спільна зона з кафе (ідея)</text>
-<text x="60" y="52" font-size="12.5" fill="#6b7461">Ідея 15.12.2026 · кафе, тераса зі сценою, вогнище, ставок і лежаки · у кошторис не входить, решта — як у варіанті 2</text>
+<text x="60" y="52" font-size="12.5" fill="#6b7461">Ідея 15.12.2026 · павільйон-кафе на 15 столиків, місце ведучого, вогнище, галявина для ігор · у кошторис не входить</text>
 <rect x="32" y="781" width="756" height="42" fill="#c9c9c4"/>
 <text x="620" y="806.2" font-size="11" fill="#6b7461" text-anchor="middle">дорога загального користування</text>
 <rect x="60" y="60" width="700" height="700" fill="#e6efd8" stroke="#5d8045" stroke-width="2"/>
@@ -109,94 +109,113 @@
 <text x="628.4" y="630.1" font-size="8.5" font-weight="700" fill="#ffffff" text-anchor="middle">Comfort</text>
 <line x1="553.4" y1="553.4" x2="606" y2="606" stroke="#e3d7bf" stroke-width="10.5" stroke-linecap="butt"/>
 <text x="750.2" y="748.8" font-size="9" fill="#6b7461" text-anchor="end">Д10 · 6,25 сот.</text>
-<rect x="404.8" y="259.5" width="10.5" height="122.5" fill="#e3d7bf"/>
-<rect x="259.5" y="453.8" width="87.5" height="10.5" fill="#e3d7bf"/>
-<rect x="473" y="453.8" width="87.5" height="10.5" fill="#e3d7bf"/>
-<rect x="347" y="431" width="126" height="56" fill="#e8d3a8" stroke="#b89a68" stroke-width="0.8"/>
-<circle cx="366.3" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="352.9" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="359.6" cy="464.9" r="2" fill="#8a7458"/>
-<circle cx="359.6" cy="478.3" r="2" fill="#8a7458"/>
-<circle cx="359.6" cy="471.6" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="391.4" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="378.1" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="384.8" cy="464.9" r="2" fill="#8a7458"/>
-<circle cx="384.8" cy="478.3" r="2" fill="#8a7458"/>
-<circle cx="384.8" cy="471.6" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="416.7" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="403.3" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="410" cy="464.9" r="2" fill="#8a7458"/>
-<circle cx="410" cy="478.3" r="2" fill="#8a7458"/>
-<circle cx="410" cy="471.6" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="441.8" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="428.5" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="435.2" cy="464.9" r="2" fill="#8a7458"/>
-<circle cx="435.2" cy="478.3" r="2" fill="#8a7458"/>
-<circle cx="435.2" cy="471.6" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="467.1" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="453.7" cy="471.6" r="2" fill="#8a7458"/>
-<circle cx="460.4" cy="464.9" r="2" fill="#8a7458"/>
-<circle cx="460.4" cy="478.3" r="2" fill="#8a7458"/>
-<circle cx="460.4" cy="471.6" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="366.3" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="352.9" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="359.6" cy="439.7" r="2" fill="#8a7458"/>
-<circle cx="359.6" cy="453.1" r="2" fill="#8a7458"/>
-<circle cx="359.6" cy="446.4" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="391.4" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="378.1" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="384.8" cy="439.7" r="2" fill="#8a7458"/>
-<circle cx="384.8" cy="453.1" r="2" fill="#8a7458"/>
-<circle cx="384.8" cy="446.4" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="416.7" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="403.3" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="410" cy="439.7" r="2" fill="#8a7458"/>
-<circle cx="410" cy="453.1" r="2" fill="#8a7458"/>
-<circle cx="410" cy="446.4" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="441.8" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="428.5" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="435.2" cy="439.7" r="2" fill="#8a7458"/>
-<circle cx="435.2" cy="453.1" r="2" fill="#8a7458"/>
-<circle cx="435.2" cy="446.4" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="467.1" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="453.7" cy="446.4" r="2" fill="#8a7458"/>
-<circle cx="460.4" cy="439.7" r="2" fill="#8a7458"/>
-<circle cx="460.4" cy="453.1" r="2" fill="#8a7458"/>
-<circle cx="460.4" cy="446.4" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<line x1="349.1" y1="484.9" x2="410" y2="433.1" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 7"/>
-<line x1="410" y1="484.9" x2="470.9" y2="433.1" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 7"/>
-<line x1="349.1" y1="433.1" x2="410" y2="484.9" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 7"/>
-<line x1="410" y1="433.1" x2="470.9" y2="484.9" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 7"/>
-<rect x="361" y="487" width="98" height="56" fill="#9a6b4f"/>
-<rect x="365.2" y="491.2" width="56" height="47.6" fill="#f4ead8"/>
-<rect x="425.4" y="491.2" width="29.4" height="47.6" fill="#d9c7a8"/>
-<rect x="362.4" y="487" width="58.8" height="3.5" fill="#bfe0ec"/>
-<rect x="361" y="491.2" width="3.5" height="47.6" fill="#bfe0ec"/>
-<circle cx="383.8" cy="526.2" r="2" fill="#8a7458"/>
-<circle cx="370.4" cy="526.2" r="2" fill="#8a7458"/>
-<circle cx="377.1" cy="526.2" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="404.8" cy="526.2" r="2" fill="#8a7458"/>
-<circle cx="391.4" cy="526.2" r="2" fill="#8a7458"/>
-<circle cx="398.1" cy="526.2" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="383.8" cy="503.8" r="2" fill="#8a7458"/>
-<circle cx="370.4" cy="503.8" r="2" fill="#8a7458"/>
-<circle cx="377.1" cy="503.8" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="404.8" cy="503.8" r="2" fill="#8a7458"/>
+<rect x="259.5" y="460.8" width="87.5" height="10.5" fill="#e3d7bf"/>
+<rect x="473" y="460.8" width="87.5" height="10.5" fill="#e3d7bf"/>
+<rect x="347" y="515" width="126" height="28" fill="#9a6b4f"/>
+<rect x="350.5" y="518.5" width="56" height="21" fill="#d9c7a8"/>
+<rect x="410" y="518.5" width="38.5" height="21" fill="#e6d6b8"/>
+<rect x="452" y="518.5" width="17.5" height="21" fill="#d9c7a8"/>
+<text x="378.5" y="531.8" font-size="8" fill="#2e3a2a" text-anchor="middle">кухня</text>
+<text x="429.3" y="531.8" font-size="8" fill="#2e3a2a" text-anchor="middle">бар</text>
+<text x="460.8" y="531.8" font-size="7.5" fill="#2e3a2a" text-anchor="middle">WC</text>
+<rect x="347" y="459" width="126" height="56" fill="#f4ead8"/>
+<circle cx="366.3" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="352.9" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="497.1" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="510.4" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="503.8" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
 <circle cx="391.4" cy="503.8" r="2" fill="#8a7458"/>
-<circle cx="398.1" cy="503.8" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<circle cx="420.9" cy="515" r="2" fill="#8a7458"/>
-<circle cx="407.6" cy="515" r="2" fill="#8a7458"/>
-<circle cx="414.2" cy="515" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
-<text x="440.1" y="512.2" font-size="7.5" fill="#2e3a2a" text-anchor="middle">кухня</text>
-<text x="440.1" y="522" font-size="7.5" fill="#2e3a2a" text-anchor="middle">і бар</text>
-<text x="356.8" y="506.6" font-size="10" font-weight="700" fill="#2e3a2a" text-anchor="end">кафе</text>
-<text x="356.8" y="519.2" font-size="9" fill="#2e3a2a" text-anchor="end">5 столиків</text>
-<text x="342.8" y="436.6" font-size="10" font-weight="700" fill="#2e3a2a" text-anchor="end">тераса</text>
-<text x="342.8" y="447.8" font-size="9" fill="#2e3a2a" text-anchor="end">10 столиків</text>
+<circle cx="378.1" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="497.1" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="510.4" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="503.8" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="416.7" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="403.3" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="410" cy="497.1" r="2" fill="#8a7458"/>
+<circle cx="410" cy="510.4" r="2" fill="#8a7458"/>
+<circle cx="410" cy="503.8" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="441.8" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="428.5" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="497.1" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="510.4" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="503.8" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="467.1" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="453.7" cy="503.8" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="497.1" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="510.4" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="503.8" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="366.3" cy="487" r="2" fill="#8a7458"/>
+<circle cx="352.9" cy="487" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="480.3" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="493.7" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="487" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="391.4" cy="487" r="2" fill="#8a7458"/>
+<circle cx="378.1" cy="487" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="480.3" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="493.7" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="487" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="416.7" cy="487" r="2" fill="#8a7458"/>
+<circle cx="403.3" cy="487" r="2" fill="#8a7458"/>
+<circle cx="410" cy="480.3" r="2" fill="#8a7458"/>
+<circle cx="410" cy="493.7" r="2" fill="#8a7458"/>
+<circle cx="410" cy="487" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="441.8" cy="487" r="2" fill="#8a7458"/>
+<circle cx="428.5" cy="487" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="480.3" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="493.7" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="487" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="467.1" cy="487" r="2" fill="#8a7458"/>
+<circle cx="453.7" cy="487" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="480.3" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="493.7" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="487" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="366.3" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="352.9" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="463.6" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="476.9" r="2" fill="#8a7458"/>
+<circle cx="359.6" cy="470.2" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="391.4" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="378.1" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="463.6" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="476.9" r="2" fill="#8a7458"/>
+<circle cx="384.8" cy="470.2" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="416.7" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="403.3" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="410" cy="463.6" r="2" fill="#8a7458"/>
+<circle cx="410" cy="476.9" r="2" fill="#8a7458"/>
+<circle cx="410" cy="470.2" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="441.8" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="428.5" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="463.6" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="476.9" r="2" fill="#8a7458"/>
+<circle cx="435.2" cy="470.2" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<circle cx="467.1" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="453.7" cy="470.2" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="463.6" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="476.9" r="2" fill="#8a7458"/>
+<circle cx="460.4" cy="470.2" r="4.2" fill="#ffffff" stroke="#8a7458" stroke-width="0.8"/>
+<polyline points="347,515 347,459 473,459 473,515" fill="none" stroke="#bfe0ec" stroke-width="4"/>
+<polyline points="347,515 347,459 473,459 473,515" fill="none" stroke="#4d86ad" stroke-width="1.4" stroke-dasharray="9 3"/>
+<text x="342.8" y="478.6" font-size="10" font-weight="700" fill="#2e3a2a" text-anchor="end">павільйон</text>
+<text x="342.8" y="489.1" font-size="9" fill="#2e3a2a" text-anchor="end">15 столиків</text>
+<text x="342.8" y="499.6" font-size="8.5" fill="#6b7461" text-anchor="end">скляні стіни,</text>
+<text x="342.8" y="510.1" font-size="8.5" fill="#6b7461" text-anchor="end">влітку відкриті</text>
+<rect x="347" y="438" width="126" height="21" fill="#e8d3a8" stroke="#b89a68" stroke-width="0.8"/>
+<line x1="349.1" y1="456.9" x2="410" y2="440.1" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 7"/>
+<line x1="410" y1="440.1" x2="470.9" y2="456.9" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 7"/>
+<rect x="392.5" y="422.6" width="35" height="15.4" fill="#c9a774" stroke="#8a6a45" stroke-width="1" rx="6"/>
+<text x="410" y="433.1" font-size="8" font-weight="700" fill="#ffffff" text-anchor="middle">ведучий</text>
+<text x="387.6" y="428.2" font-size="9" fill="#2e3a2a" text-anchor="end">місце ведучого:</text>
+<text x="387.6" y="438.7" font-size="8.5" fill="#6b7461" text-anchor="end">забави, конкурси</text>
+<rect x="371.5" y="298" width="98" height="112" fill="#e2efcf" stroke="#9bbf7a" stroke-width="1.2" stroke-dasharray="6 4" rx="14"/>
+<text x="420.5" y="344.2" font-size="10" font-weight="700" fill="#2e3a2a" text-anchor="middle">галявина для ігор</text>
+<text x="420.5" y="355.4" font-size="9" fill="#6b7461" text-anchor="middle">конкурси, командні ігри,</text>
+<text x="420.5" y="365.9" font-size="9" fill="#6b7461" text-anchor="middle">бадмінтон, петанк</text>
 <circle cx="315.5" cy="340" r="25.2" fill="none" stroke="#a5784a" stroke-width="5" stroke-opacity="0.55"/>
 <circle cx="315.5" cy="340" r="11.2" fill="#e8c9a0" stroke="#a5784a" stroke-width="1"/>
 <circle cx="315.5" cy="340" r="4.9" fill="#c0582f"/>
-<text x="315.5" y="377.8" font-size="9" fill="#2e3a2a" text-anchor="middle">вогнище з круглою лавою</text>
+<text x="315.5" y="373.6" font-size="9" font-weight="700" fill="#2e3a2a" text-anchor="middle">вогнище</text>
+<text x="315.5" y="383.4" font-size="9" fill="#2e3a2a" text-anchor="middle">з круглою лавою</text>
 <rect x="490.5" y="421.9" width="15.4" height="9.1" fill="#f7f1e3" stroke="#b89a68" stroke-width="0.8" rx="2"/>
 <rect x="490.5" y="423.3" width="3.5" height="6.3" fill="#d8c3a0"/>
 <rect x="516.4" y="421.9" width="15.4" height="9.1" fill="#f7f1e3" stroke="#b89a68" stroke-width="0.8" rx="2"/>
@@ -206,13 +225,6 @@
 <rect x="516.4" y="396.7" width="15.4" height="9.1" fill="#f7f1e3" stroke="#b89a68" stroke-width="0.8" rx="2"/>
 <rect x="516.4" y="398.1" width="3.5" height="6.3" fill="#d8c3a0"/>
 <text x="515" y="444.3" font-size="9" fill="#2e3a2a" text-anchor="middle">лежаки під деревами</text>
-<ellipse cx="469.5" cy="315.5" rx="45.5" ry="29.400000000000002" fill="#a9d3e6" stroke="#6aa6bf" stroke-width="1.2"/>
-<rect x="415.3" y="311.3" width="17.2" height="8.4" fill="#c9a774" stroke="#8a6a45" stroke-width="0.6"/>
-<text x="469.5" y="318.3" font-size="9.5" font-weight="700" fill="#2e5f75" text-anchor="middle">ставок</text>
-<rect x="385.5" y="382" width="49" height="28" fill="#c9a774" stroke="#8a6a45" stroke-width="1"/>
-<text x="410" y="399.5" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">сцена</text>
-<text x="440.1" y="391.8" font-size="9" fill="#6b7461">музиканти,</text>
-<text x="440.1" y="403" font-size="9" fill="#6b7461">конкурси</text>
 <circle cx="82.4" cy="564" r="14.7" fill="#5f8a45" fill-opacity="0.85"/>
 <circle cx="737.6" cy="543" r="11.9" fill="#7fa65e" fill-opacity="0.85"/>
 <circle cx="82.4" cy="522" r="11.9" fill="#5f8a45" fill-opacity="0.85"/>
@@ -276,7 +288,7 @@
 <circle cx="529" cy="529" r="14.7" fill="#5f8a45" fill-opacity="0.85"/>
 <circle cx="291" cy="291" r="11.9" fill="#7fa65e" fill-opacity="0.85"/>
 <circle cx="529" cy="291" r="11.9" fill="#5f8a45" fill-opacity="0.85"/>
-<circle cx="354" cy="294.5" r="14.7" fill="#7fa65e" fill-opacity="0.85"/>
+<circle cx="326" cy="284" r="14.7" fill="#7fa65e" fill-opacity="0.85"/>
 <circle cx="291" cy="410" r="11.9" fill="#5f8a45" fill-opacity="0.85"/>
 <circle cx="529" cy="410" r="11.9" fill="#7fa65e" fill-opacity="0.85"/>
 <line x1="64.2" y1="753.7" x2="382" y2="753.7" stroke="#7fa65e" stroke-width="7" stroke-linecap="round"/>
@@ -327,11 +339,11 @@
 <rect x="800" y="244" width="20" height="13" fill="#d9d3c4"/>
 <text x="828" y="254" font-size="12" fill="#2e3a2a">парковка</text>
 <rect x="800" y="266" width="20" height="13" fill="#9a6b4f"/>
-<text x="828" y="276" font-size="12" fill="#2e3a2a">кафе (ідея, не в кошторисі)</text>
+<text x="828" y="276" font-size="12" fill="#2e3a2a">павільйон-кафе (ідея)</text>
 <rect x="800" y="288" width="20" height="13" fill="#c9a774" stroke="#8a6a45"/>
-<text x="828" y="298" font-size="12" fill="#2e3a2a">сцена (ідея)</text>
-<ellipse cx="810" cy="317" rx="10" ry="6" fill="#a9d3e6" stroke="#6aa6bf"/>
-<text x="828" y="320" font-size="12" fill="#2e3a2a">ставок (ідея)</text>
+<text x="828" y="298" font-size="12" fill="#2e3a2a">місце ведучого (ідея)</text>
+<rect x="800" y="310" width="20" height="13" fill="#e2efcf" stroke="#9bbf7a" stroke-dasharray="4 3"/>
+<text x="828" y="320" font-size="12" fill="#2e3a2a">галявина для ігор (ідея)</text>
 <line x1="800" y1="339" x2="820" y2="339" stroke="#7fa65e" stroke-width="7" stroke-linecap="round"/>
 <text x="828" y="342" font-size="12" fill="#2e3a2a">живопліт замість паркану</text>
 <circle cx="810" cy="361" r="7" fill="#7fa65e"/>
@@ -359,9 +371,9 @@
 <text x="1100" y="580" font-size="11.5" fill="#2e3a2a" text-anchor="end">≈ 320 м</text>
 <text x="800" y="598" font-size="11.5" fill="#2e3a2a" font-weight="700">Ліхтарі</text>
 <text x="1100" y="598" font-size="11.5" fill="#2e3a2a" text-anchor="end">12 опор + 10 біля доріжок</text>
-<text x="800" y="628" font-size="11.5" fill="#6b7461">Камерно й просторо: кафе зі склом,</text>
-<text x="800" y="644" font-size="11.5" fill="#6b7461">тераса під гірляндами, сцена біля столиків,</text>
-<text x="800" y="660" font-size="11.5" fill="#6b7461">вогнище, ставок з помостом, лежаки під</text>
-<text x="800" y="676" font-size="11.5" fill="#6b7461">деревами. Без дискотек і дитмайданчика.</text>
-<text x="800" y="692" font-size="11.5" fill="#6b7461">У кошторис не входить; землі — гектар.</text>
+<text x="800" y="628" font-size="11.5" fill="#6b7461">Павільйон зі скляними стінами працює</text>
+<text x="800" y="644" font-size="11.5" fill="#6b7461">цілий рік, влітку стіни відкриваються.</text>
+<text x="800" y="660" font-size="11.5" fill="#6b7461">Ведучий, конкурси, корпоративи; вогнище</text>
+<text x="800" y="676" font-size="11.5" fill="#6b7461">з круглою лавою, галявина для ігор,</text>
+<text x="800" y="692" font-size="11.5" fill="#6b7461">лежаки. У кошторис не входить.</text>
 </svg>
