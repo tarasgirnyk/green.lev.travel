@@ -13,3 +13,6 @@ tmp/pdfs/
 # Local software installers and browser shortcuts
 /business/дизайни/OpenOffice 4.1.16 (ru) Installation Files/
 /business/дизайни/**/*.lnk
+
+# Obsidian: особисті налаштування кожного
+.obsidian/
