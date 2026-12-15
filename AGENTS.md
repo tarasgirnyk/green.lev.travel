@@ -47,7 +47,7 @@
 | Стопка питань до моделі з відповідями | `business/questions.md` |
 | Журнал рішень | `business/decisions.md` |
 | Поточна робота (пакет для партнера) | `business/project/` |
-| **Бізнес-план** — головний документ (Claude Docs) | https://claude.ai/artifact/VSbVzrmKMENe9DGL8xrsgz; як працюємо — `business/project/business-plan/document-workflow.md`; копія — `business/project/business-plan/copy/` |
+| **Бізнес-план** — головний документ (Claude Docs) | https://claude.ai/artifact/VSbVzrmKMENe9DGL8xrsgz; як працюємо — `business/project/business-plan/document-workflow.md`; копія — `business/project/business-plan/copy/`; готові версії у PDF — `business/project/business-plan/versions/` |
 | Дослідження ринку: конкуренти, ціни доби, будиночок проти квартири | `business/project/02-market/` |
 | Кошторис містечка, економіка | `business/project/07-economics/` |
 | Земля й перша локація | `business/project/05-first-project/` |
