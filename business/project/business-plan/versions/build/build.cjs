@@ -64,6 +64,8 @@ function inline(s) {
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/(^|[^*\w])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
   s = s.replace(/(\d) (тис|млн|грн|сотки|соток|ночей|місяц|м²|га|км|м\b|%)/g, '$1&nbsp;$2');
+  s = s.replace(/(\d) (?=\d{3}(?!\d))/g, '$1&nbsp;'); // «5 500» не розриваємо
+  s = s.replace(/(\d)–(?=\d)/g, '$1&#8288;–&#8288;'); // «65–105» не розриваємо
   s = s.replace(/ — /g, '&nbsp;— ');
   return s;
 }
@@ -127,7 +129,7 @@ const PICS = {
 // ---------- частини документа ----------
 const PARTS = [
   { n: 'I', title: 'Задум', line: 'Що ми робимо і чому це потрібно людям', count: 4 },
-  { n: 'II', title: 'Гроші', line: 'Скільки коштує будиночок, скільки заробляє власник і скільки — ми', count: 5 },
+  { n: 'II', title: 'Гроші', line: 'Скільки коштує будиночок, звідки земля, скільки заробляє власник і скільки — ми', count: 6 },
   { n: 'III', title: 'Ріст', line: 'Як з одного містечка виростає мережа', count: 5 },
   { n: 'IV', title: 'Чесно про головне', line: 'Ризики, команда й те, що ми ще вирішуємо', count: 99 },
 ];
@@ -138,7 +140,8 @@ PARTS.forEach(p => p.sections.forEach(s => { s.num = String(++num).padStart(2, '
 
 function sectionHtml(s) {
   const blocks = toBlocks(s.lines);
-  let h = `<section class="chapter"><div class="kicker"><span class="k-num">${s.num}</span><span class="k-part">${s.part.n} · ${esc(s.part.title)}</span></div><h2>${inline(s.title)}</h2>`;
+  const tight = /^(Дохід власника|Шлях грошей)/.test(s.title) ? ' tight' : ''; // щоб не лишалося хвостів на новій сторінці
+  let h = `<section class="chapter${tight}"><div class="kicker"><span class="k-num">${s.num}</span><span class="k-part">${s.part.n} · ${esc(s.part.title)}</span></div><h2>${inline(s.title)}</h2>`;
   let leadDone = false, ulSeen = false, tableSeen = false;
   for (const b of blocks) {
     if (b.type === 'p') {
@@ -180,7 +183,7 @@ const html = `<!doctype html>
 
 <section class="cover">
   <div class="cover-img"></div><div class="cover-shade"></div>
-  <img class="cover-logo" src="../img/lev-plus-primary-light.svg" alt="LEV.plus">
+  <img class="cover-logo" src="../img/lev-plus-primary-light.png" alt="LEV.plus">
   <div class="cover-tag">Господарі відпочинку</div>
   <div class="cover-body">
     <div class="cover-kicker">Версія ${VERSION} · ${DATE_LONG}</div>
@@ -194,7 +197,7 @@ const html = `<!doctype html>
 
 <section class="manifesto">
   <div class="lion lion-m"></div>
-  <img class="m-logo" src="../img/lev-plus-primary.svg" alt="LEV.plus">
+  <img class="m-logo" src="../img/lev-plus-primary.png" alt="LEV.plus">
   <div class="label">Наша місія</div>
   <p class="mission">${inline(MISSION)}</p>
   <div class="gold-rule"></div>
@@ -224,7 +227,7 @@ ${p.sections.map(sectionHtml).join('\n')}`).join('\n')}
 
 <section class="back">
   <div class="lion lion-b"></div>
-  <img class="b-logo" src="../img/lev-plus-primary-light.svg" alt="LEV.plus">
+  <img class="b-logo" src="../img/lev-plus-primary-light.png" alt="LEV.plus">
   <div class="b-tag">Господарі відпочинку</div>
   <p class="b-mission">${inline(MISSION)}</p>
   <div class="b-meta">Бізнес-план · версія ${VERSION} · ${DATE_LONG}<br>Документ для розмови з партнерами й інвесторами</div>
@@ -239,10 +242,17 @@ console.log('sections:', sections.length, PARTS.map(p => p.sections.length).join
 if (!args['html-only']) {
   const edge = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Google/Chrome/Application/chrome.exe'].find(fs.existsSync);
   const tmp = path.join(HERE, 'out', 'business-plan.pdf');
+  fs.rmSync(tmp, { force: true }); // інакше можна скопіювати PDF із попередньої збірки
   try {
     execFileSync(edge, ['--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--run-all-compositor-stages-before-draw',
       '--virtual-time-budget=30000', `--print-to-pdf=${tmp}`, 'file:///' + OUT_HTML.replace(/\\/g, '/')], { stdio: 'pipe' });
-  } catch (e) { if (!fs.existsSync(tmp)) throw e; }
+  } catch (e) { console.error(String(e.message).split('\n')[0]); }
+  // Edge інколи завершується раніше, ніж допише файл: чекаємо, поки розмір перестане змінюватися
+  const sleep = ms => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+  const size = () => (fs.existsSync(tmp) ? fs.statSync(tmp).size : 0);
+  let last = -1, same = 0;
+  for (let i = 0; i < 120 && same < 4; i++) { sleep(500); const s = size(); same = s && s === last ? same + 1 : 0; last = s; }
+  if (same < 4) throw new Error('PDF не з’явився: ' + tmp);
   fs.copyFileSync(tmp, OUT_PDF);
   console.log('pdf:', OUT_PDF, Math.round(fs.statSync(OUT_PDF).size / 1024) + ' KB');
 }
