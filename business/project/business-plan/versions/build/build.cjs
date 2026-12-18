@@ -1,6 +1,6 @@
 // Збирає PDF бізнес-плану Lev Plus у фірмовому стилі з копії документа.
 //
-//   node build.cjs --version 1 --date 2026-12-15
+//   node build.cjs --version 3 --date 2026-12-19
 //
 // Джерело тексту — copy/business-plan.md (копія документа з Claude Docs).
 // Графіки — charts.cjs. Картинки — img/. Друк — Microsoft Edge без вікна.
@@ -129,8 +129,8 @@ const PICS = {
 // ---------- частини документа ----------
 const PARTS = [
   { n: 'I', title: 'Задум', line: 'Що ми робимо і чому це потрібно людям', count: 4 },
-  { n: 'II', title: 'Гроші', line: 'Скільки коштує будиночок, звідки земля, скільки заробляє власник і скільки — ми', count: 6 },
-  { n: 'III', title: 'Ріст', line: 'Як з одного містечка виростає мережа', count: 5 },
+  { n: 'II', title: 'Гроші', line: 'Скільки коштує будиночок, звідки земля, скільки заробляє власник і скільки — ми', count: 7 },
+  { n: 'III', title: 'Ріст', line: 'Як з одного містечка виростає мережа', count: 4 },
   { n: 'IV', title: 'Чесно про головне', line: 'Ризики, команда й те, що ми ще вирішуємо', count: 99 },
 ];
 let k = 0;
@@ -148,8 +148,6 @@ function sectionHtml(s) {
       if (isHeadingP(b.text)) { h += `<h3>${inline(headingText(b.text))}</h3>`; continue; }
       if (!leadDone) { h += `<p class="lead">${inline(b.text)}</p>`; leadDone = true; continue; }
       h += `<p>${inline(b.text)}</p>`;
-    } else if (b.type === 'ul' && s.title === 'Команда') {
-      h += teamHtml(b.items);
     } else if (b.type === 'ul') {
       h += listHtml(b.items, false);
       if (/^Продукт/.test(s.title) && !ulSeen) h += PICS.plan;
